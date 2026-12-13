@@ -36,11 +36,11 @@ Réaliser une carte de profil centrée à l'écran avec une couverture, un avata
 
 ## Maquette ordinateur
 
-![Carte de profil, version ordinateur](maquettes/01-profil-desktop.png)
+![Carte de profil, version ordinateur](./01-profil-desktop.png)
 
 ## Maquette mobile
 
-![Carte de profil, version mobile](maquettes/01-profil-mobile.png)
+![Carte de profil, version mobile](./01-profil-mobile.png)
 
 ## Travail demandé
 
@@ -89,11 +89,11 @@ Réaliser une page d'accueil e-commerce statique avec une navigation, une sectio
 
 ## Maquette ordinateur
 
-![Boutique en ligne, version ordinateur](maquettes/02-boutique-desktop.png)
+![Boutique en ligne, version ordinateur](./02-boutique-desktop.png)
 
 ## Maquette mobile
 
-![Boutique en ligne, version mobile](maquettes/02-boutique-mobile.png)
+![Boutique en ligne, version mobile](./02-boutique-mobile.png)
 
 ## Travail demandé
 
@@ -151,11 +151,11 @@ Réaliser une interface administrative statique destinée à un département uni
 
 ## Maquette ordinateur
 
-![Dashboard administratif, version ordinateur](maquettes/03-dashboard-desktop.png)
+![Dashboard administratif, version ordinateur](./03-dashboard-desktop.png)
 
 ## Maquette mobile
 
-![Dashboard administratif, version mobile](maquettes/03-dashboard-mobile.png)
+![Dashboard administratif, version mobile](./03-dashboard-mobile.png)
 
 ## Travail demandé
 
